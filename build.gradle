@@ -1,13 +1,3 @@
-plugins { id 'com.android.application' }
-
-android {
-    namespace 'com.sundarban.lastboat'
-    compileSdk 35
-    defaultConfig {
-        applicationId 'com.sundarban.lastboat'
-        minSdk 23
-        targetSdk 35
-        versionCode 1
-        versionName '1.0.0'
-    }
+plugins {
+    id 'com.android.application' version '8.5.2' apply false
 }
